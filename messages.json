@@ -1,0 +1,10 @@
+[
+    {
+        "type": "received",
+        "from": "alice",
+        "plaintext": "h r u",
+        "iv_b64": "foJ5n1TQfwlAQ7SQzt3n5w==",
+        "ciphertext_b64": "lXB+MzHB7xewSclbDnS6Og==",
+        "timestamp": "2025-10-20 18:04:59"
+    }
+]
